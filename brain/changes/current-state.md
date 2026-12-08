@@ -69,3 +69,15 @@ by design and documented). Demo re-run on the shipped state: exit 0.
 **Only open item: Dr. Sharif's paper+domain approval — showing Friday
 11 Dec 2026, 08:30, LT 8; record his verdict after that class.**
 Details: `brain/changes/sessions/2026-12-08-05-completion-repo-report-slides.md`.
+
+## Report rebuild — 8 Dec 2026 (session 06)
+Wadi's order: organize the report, fix font sizes, add visuals/graphs, cut
+the detail. DONE: `report/generate_report.py` rewritten — consistent
+Calibri hierarchy (H1 16 / H2 13 / body 11), page numbers, short contents,
+**20 pp → 15 pp**, prose cut to main points + bullets. Six matplotlib
+figures from real data only: architecture diagram, dataset/accuracy
+results, per-class accuracy (all 25, two-panel), rules-by-group chart,
+testing summary (55/55), Q2 proof-tree diagram. Full 25-rule table moved
+to Appendix B (compact). QA gate passed by visual inspection of rendered
+pages (title, architecture, DL, rules, results, testing, appendix) — two
+chart-label clipping defects found and fixed before shipping.

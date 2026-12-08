@@ -4,7 +4,7 @@
 hand-built knowledge base + inference engine reasons over them and *shows its
 proof* — an implementation of a 2026 neuro-symbolic research paper, in Python.
 
-**Current phase:** PROJECT COMPLETE (8 Dec 2026) — system built and verified end-to-end (DL + KB + engine + CLI + web UI, 55/55 tests); NutriRec PDF + IF evidence filed in `paper/`; final report (20 pp) in `report/`; slides (13) in `slides/`; public repo live: https://github.com/abduIwahid/diet-recommendation-neuro-symbolic. Only open item: Dr. Sharif's paper+domain approval — showing Fri 11 Dec 2026, 08:30, LT 8. See `changes/current-state.md` + session 05 note.
+**Current phase:** PROJECT COMPLETE (8 Dec 2026) — system built and verified end-to-end (DL + KB + engine + CLI + web UI, 55/55 tests); NutriRec PDF + IF evidence filed in `paper/`; final report (15 pp, visual rebuild session 06) in `report/`; slides (13) in `slides/`; public repo live: https://github.com/abduIwahid/diet-recommendation-neuro-symbolic. Only open item: Dr. Sharif's paper+domain approval — showing Fri 11 Dec 2026, 08:30, LT 8. See `changes/current-state.md` + session 05 note.
 
 ## ⚠️ TWO DIFFERENT BRIEFS ARRIVED ON 2026-11-24 — READ THIS FIRST
 | When | Document | Project it describes |
