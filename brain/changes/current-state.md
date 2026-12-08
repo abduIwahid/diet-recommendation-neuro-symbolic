@@ -57,3 +57,15 @@ Coordinator regression. Remaining work is submission-side only: file the
 NutriRec PDF + IF evidence in paper/, write the final report + slides, and
 confirm Dr. Sharif's paper+domain approval (recorded UNKNOWN). Known
 limitations are listed in session 04's note — all documented, none hidden.
+
+## Completion — 8 Dec 2026 (session 05)
+Wadi ordered the full completion + repo. DONE: NutriRec PDF filed in
+`paper/` (genuine IEEE version of record, verified; IF 3.6 (2024) evidence
+in `paper/reference.md`); final report in `report/` (DOCX + PDF, 20 pages);
+slides in `slides/` (13 slides, 16:9); PUBLIC repo live at
+https://github.com/abduIwahid/diet-recommendation-neuro-symbolic
+(99 files pushed, tree read-back verified; checkpoints + dataset excluded
+by design and documented). Demo re-run on the shipped state: exit 0.
+**Only open item: Dr. Sharif's paper+domain approval — showing Friday
+11 Dec 2026, 08:30, LT 8; record his verdict after that class.**
+Details: `brain/changes/sessions/2026-12-08-05-completion-repo-report-slides.md`.

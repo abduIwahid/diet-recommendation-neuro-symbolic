@@ -1,5 +1,13 @@
 # Changelog — verified changes only
 
+## 2026-12-08 — Completion round: paper PDF, report, slides, public repo (session 05)
+- **Change:** NutriRec PDF filed in `paper/` (genuine IEEE version of record, 14 pp, verified) + IF 3.6 (2024) evidence recorded in `paper/reference.md`; final report written to `report/` (DOCX + PDF, 20 pages); presentation deck in `slides/` (13 slides); root README rewritten; MIT LICENSE + .gitignore added; PUBLIC repo created and pushed.
+  → **Reason:** Wadi's order — create the repo and complete the full project including every submission-side item.
+  → **Affected Area:** `paper/`, `report/`, `slides/`, README, LICENSE, .gitignore, GitHub.
+  → **Impact:** the project is submission-complete except Dr. Sharif's approval verdict (showing Fri 11 Dec 2026).
+  → **Evidence:** repo https://github.com/abduIwahid/diet-recommendation-neuro-symbolic — 99 files, commit 3b42b20f, recursive-tree read-back verified (key files + sizes, no leaked paths); demo re-run exit 0 on the shipped state. Session file `changes/sessions/2026-12-08-05-completion-repo-report-slides.md`.
+  → **Status:** Done (Verified).
+
 ## 2026-12-08 — Frontend + integrations layer built (session 03)
 - **Change:** `app/pipeline.py`, full CLI in `app/main.py` (menu + `--demo`), Streamlit web UI in `app/web.py`, and `tests/test_queries.py` (21 tests) added; README updated.
   → **Reason:** wire the verified symbolic backend + DL model into the end-to-end demo the brief is marked on (integration 15 + queries/explainability 10).
