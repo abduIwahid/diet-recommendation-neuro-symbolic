@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Dataset (Food-101 subset images + Hugging Face parquet cache — ~5.3 GB,
+# re-downloadable; see data/README.md and models/dataset.py)
+data/hf_parquet/
+data/food101_subset/*
+!data/food101_subset/subset_counts.json
+
+# Model checkpoints (dish_cnn.pt 44.8 MB, features.pt 23.1 MB — too large
+# for this repo; training is reproducible from models/train.py, verified
+# metrics live in models/metrics.json)
+models/checkpoints/
+
+# Logs and OS noise
+*.log
+.DS_Store

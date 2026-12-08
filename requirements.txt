@@ -1,0 +1,11 @@
+# Symbolic side (kb/ + engine/): Python standard library ONLY — the KRR
+# core is hand-written by design (brain/DECISIONS.md ADR-003, no
+# rule-engine / logic libraries). The only requirement is the test runner.
+pytest>=8
+
+# DL side (models/, owned by the ML agent): PyTorch + torchvision live in
+# the project virtualenv at .venv/ — do NOT install torch into the system
+# python. The engine imports run with plain python3 without torch present.
+# The full test suite (tests/test_queries.py has a real-model Q4 test)
+# and the web UI (app/web.py, Streamlit) run under the .venv python:
+# .venv/ additionally holds pytest, torch, torchvision, pillow, streamlit.
