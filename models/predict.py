@@ -10,6 +10,7 @@ once, lazily, at module level on first use.
 
 from __future__ import annotations
 
+import urllib.request
 from pathlib import Path
 
 import torch
@@ -19,6 +20,12 @@ from torchvision import models, transforms
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 CKPT_PATH = PROJECT_ROOT / "models" / "checkpoints" / "dish_cnn.pt"
+# The 44.8 MB checkpoint is too large for the GitHub repo, so it is hosted
+# on the Hugging Face Hub and downloaded on first use when missing locally.
+HF_CKPT_URL = (
+    "https://huggingface.co/abdu1wahid/diet-cnn-checkpoint"
+    "/resolve/main/dish_cnn.pt"
+)
 
 _model: nn.Module | None = None
 _classes: list[str] | None = None
@@ -31,10 +38,26 @@ _transform = transforms.Compose([
 ])
 
 
+def _ensure_checkpoint() -> None:
+    """Download the checkpoint from Hugging Face if it is not on disk."""
+    if CKPT_PATH.exists():
+        return
+    CKPT_PATH.parent.mkdir(parents=True, exist_ok=True)
+    try:
+        urllib.request.urlretrieve(HF_CKPT_URL, CKPT_PATH)
+    except Exception as exc:
+        CKPT_PATH.unlink(missing_ok=True)
+        raise FileNotFoundError(
+            f"Model checkpoint not found at {CKPT_PATH} and downloading "
+            f"it from {HF_CKPT_URL} failed ({exc}). "
+            "Train it first with: python -m models.train") from exc
+
+
 def _load() -> tuple[nn.Module, list[str]]:
     global _model, _classes
     if _model is not None and _classes is not None:
         return _model, _classes
+    _ensure_checkpoint()
     if not CKPT_PATH.exists():
         raise FileNotFoundError(
             f"Model checkpoint not found at {CKPT_PATH}. "
