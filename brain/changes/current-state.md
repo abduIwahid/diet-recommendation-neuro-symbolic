@@ -98,3 +98,20 @@ set to **https://diet-check.streamlit.app**. Wadi is running the
 Streamlit Cloud deploy himself under that subdomain; pushes to main
 auto-redeploy. Details:
 `brain/changes/sessions/2026-12-09-07-frontend-upgrade-and-live-link.md`.
+
+## Multipage restructure — 9 Dec 2026 (session 08)
+Wadi's order: a landing page, the rest as separate pages, header +
+footer, and drag-and-drop for photos. DONE: the Streamlit UI is now a
+four-page site — `app/web.py` is a thin `st.navigation` entry (path
+unchanged, Cloud deploy unaffected); shared chrome in `app/chrome.py`
+(header with nav pills + footer on every page, styles, profile
+sidebar, results renderer); pages in `app/pages/`: Home (landing:
+hero, CTA, building blocks, 4-step strip, demo profiles), Check a
+Dish (photo flow with a large styled drag-and-drop dropzone,
+jpg/jpeg/png/webp), Menu Browser (menu flow), How It Works
+(architecture figure, verified model/engine facts, 25 rules in 6
+groups, limitations). Behaviour identical: Playwright click-through
+(landing CTA → check page; menu verdict caesar_salad/ali = AVOID with
+trace) and `app.main --demo` exit 0. README layout updated;
+`docs/ui-preview.png` is now the landing page. Details:
+`brain/changes/sessions/2026-12-09-08-multipage-restructure.md`.

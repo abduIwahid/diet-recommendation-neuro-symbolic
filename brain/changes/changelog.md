@@ -39,3 +39,5 @@
   → **Status:** Done (Verified) — brief-authority confirmation by Wadi still pending.
 
 - 2026-12-08 (session 04): QA + Reviewer pass complete (55/55 tests, accuracy claim independently verified 0.80@100 vs 0.77 claimed); Coordinator applied the Reviewer's must-fix doc/spec corrections + ask_goal dedupe; paper/reference.md filed. Build closed; submission artefacts (paper PDF/IF, report, slides) remain.
+
+- 2026-12-09 (session 08): Web UI restructured into a four-page site (landing Home, Check a Dish with drag-and-drop photo dropzone, Menu Browser, How It Works) with shared header/footer via app/chrome.py + st.navigation; behaviour verified identical (Playwright click-through + demo exit 0). README layout + ui-preview refreshed.

@@ -93,9 +93,13 @@ reported **uncertain** (below the 0.60 threshold, R-15) with no verdict.
 ## Repository layout
 
 ```
-app/        pipeline, CLI (app/main.py), Streamlit UI (app/web.py —
-            the "Diet Check" branded UI; background art in app/assets/)
-docs/       ui-preview.png — screenshot of the live web UI
+app/        pipeline, CLI (app/main.py), Streamlit UI: app/web.py is
+            the multipage entry (st.navigation, main file unchanged);
+            shared chrome (header, footer, styles, profile sidebar,
+            results renderer) in app/chrome.py; pages in app/pages/
+            (Home landing, Check a Dish with drag-and-drop photo
+            upload, Menu Browser, How It Works); art in app/assets/
+docs/       ui-preview.png — screenshot of the web UI landing page
 engine/     terms, unification, KB store, backward/forward chaining, tracer, DL bridge
 kb/         facts (597), the 25 rules, predicate vocabulary
 models/     dataset build, training, inference; metrics.json + labels.json
