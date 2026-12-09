@@ -81,3 +81,20 @@ testing summary (55/55), Q2 proof-tree diagram. Full 25-rule table moved
 to Appendix B (compact). QA gate passed by visual inspection of rendered
 pages (title, architecture, DL, rules, results, testing, appendix) — two
 chart-label clipping defects found and fixed before shipping.
+
+## Frontend upgrade + live link — 9 Dec 2026 (session 07)
+Wadi's order: upgrade the frontend, full SVG/video background, update
+GitHub + README. DONE: `app/web.py` rebranded as **Diet Check** —
+illustrated food SVG background (`app/assets/bg.svg`, baked-in uniform
+scrim, embedded as data URI), frosted content card, sidebar profiles,
+fresh green/teal palette, Plus Jakarta Sans, colour-coded verdict
+cards; `.streamlit/config.toml` theme added. Presentation only — the
+demo (`app.main --demo`, exit 0) and live Playwright passes (menu +
+photo modes, 1280px + 390px) prove the pipeline is untouched. A CSS
+icon-font bug (Material ligatures rendering as text) was caught in QA
+and fixed. Pushed in commit `8c5e1908` (read-back verified); README
+gained a "Live demo" section + `docs/ui-preview.png`; repo homepage
+set to **https://diet-check.streamlit.app**. Wadi is running the
+Streamlit Cloud deploy himself under that subdomain; pushes to main
+auto-redeploy. Details:
+`brain/changes/sessions/2026-12-09-07-frontend-upgrade-and-live-link.md`.

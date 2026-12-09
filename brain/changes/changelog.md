@@ -1,5 +1,13 @@
 # Changelog — verified changes only
 
+## 2026-12-09 — Frontend upgrade ("Diet Check") + live demo link (session 07)
+- **Change:** `app/web.py` presentation rebuilt — Diet Check branding, illustrated SVG food background (`app/assets/bg.svg`, baked-in scrim, data-URI embed), frosted content card, sidebar profiles, fresh green/teal palette, Plus Jakarta Sans; `.streamlit/config.toml` theme added; Material icon-font CSS bug found in QA and fixed. README gained a "Live demo" section + `docs/ui-preview.png`; repo homepage set to https://diet-check.streamlit.app.
+  → **Reason:** Wadi's order — frontend upgrade, full background image/video, GitHub + README update, alongside his own Streamlit Cloud deploy at diet-check.streamlit.app.
+  → **Affected Area:** `app/web.py`, `app/assets/bg.svg`, `.streamlit/config.toml`, `docs/ui-preview.png`, README, GitHub metadata.
+  → **Impact:** the deployed app (auto-redeploys from main) now presents as a branded product; zero behaviour change — pipeline, rules and verdicts identical.
+  → **Evidence:** commit `8c5e1908` with per-file API read-back verification; local Playwright screenshots at 1280px + 390px inspected (menu + photo modes end-to-end); `app.main --demo` exit 0.
+  → **Status:** Done (Verified locally; Wadi's Cloud deploy in his hands).
+
 ## 2026-12-08 — Completion round: paper PDF, report, slides, public repo (session 05)
 - **Change:** NutriRec PDF filed in `paper/` (genuine IEEE version of record, 14 pp, verified) + IF 3.6 (2024) evidence recorded in `paper/reference.md`; final report written to `report/` (DOCX + PDF, 20 pages); presentation deck in `slides/` (13 slides); root README rewritten; MIT LICENSE + .gitignore added; PUBLIC repo created and pushed.
   → **Reason:** Wadi's order — create the repo and complete the full project including every submission-side item.
