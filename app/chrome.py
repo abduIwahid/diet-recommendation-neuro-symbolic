@@ -3,8 +3,9 @@ profile sidebar and the results renderer, used by every page.
 
 The entry point is app/web.py (Streamlit multipage via st.navigation);
 the pages live in app/pages/. This module holds everything the pages
-share so the design system (full-screen food SVG background, frosted
-card, green palette, Plus Jakarta Sans) stays identical everywhere.
+share so the design system (full-screen food SVG background, content
+flowing directly on the background with no fixed boxes, green
+palette, Plus Jakarta Sans) stays identical everywhere.
 
 Behaviour note: the profile form, the pipeline calls and the results
 rendering below are the exact code that used to live in the single-page
@@ -70,8 +71,9 @@ def set_pages(pages: dict) -> None:
 
 def _background_css() -> str:
     """Full-screen background: the illustrated SVG scene (with its own
-    baked-in white scrim) as a data URI, so no static-file serving is
-    needed on Streamlit Cloud."""
+    baked-in soft radial lightening behind the content column) as a
+    data URI, so no static-file serving is needed on Streamlit
+    Cloud."""
     try:
         svg = BG_SVG.read_text(encoding="utf-8")
         uri = "data:image/svg+xml;charset=utf-8," + quote(svg, safe="")
@@ -105,24 +107,20 @@ span[data-testid="stIconMaterial"] {{
 header[data-testid="stHeader"] {{ background: transparent; }}
 #MainMenu, footer {{ visibility: hidden; }}
 
-/* frosted content card */
+/* content flows directly on the background: no card, no box.
+   Legibility comes from the deep-green ink and the soft radial
+   lightening baked into the background SVG itself. */
 .block-container {{
     max-width: 880px;
-    background: rgba(255, 255, 255, 0.88);
-    -webkit-backdrop-filter: blur(16px) saturate(1.25);
-    backdrop-filter: blur(16px) saturate(1.25);
-    border: 1px solid rgba(11, 110, 79, 0.14);
-    border-radius: 26px;
-    box-shadow: 0 24px 60px rgba(11, 61, 44, 0.16);
-    padding: 2.1rem 2.4rem 2.5rem;
-    margin-top: 1.6rem;
+    background: transparent;
+    padding: 1.3rem 1.2rem 2.5rem;
+    margin-top: 0.5rem;
     margin-bottom: 2rem;
 }}
 
-/* sidebar */
+/* sidebar: a barely-there mint wash that blends into the scene */
 [data-testid="stSidebar"] {{
-    background: linear-gradient(180deg, #eafaf0 0%, #ddf2e6 100%);
-    border-right: 1px solid rgba(11, 110, 79, 0.14);
+    background: linear-gradient(180deg, rgba(234, 250, 240, 0.66) 0%, rgba(221, 242, 230, 0.45) 100%);
 }}
 [data-testid="stSidebar"] h2 {{
     color: #0b3d2c;
@@ -223,12 +221,13 @@ header[data-testid="stHeader"] {{ background: transparent; }}
 .stButton > button:hover {{ background: #0b8a5e; color: #ffffff; transform: translateY(-1px); }}
 .stButton > button:active {{ background: #097350; color: #ffffff; }}
 
-/* verdict + info alerts */
+/* verdict + info alerts: soft tinted status bands that blend with
+   the background (colour coding kept, hard card chrome removed) */
 [data-testid="stAlert"] {{
     border-radius: 14px;
-    border-left: 6px solid rgba(11, 61, 44, 0.35);
+    border: 1px solid rgba(11, 61, 44, 0.08);
     font-weight: 600;
-    box-shadow: 0 6px 16px rgba(11, 61, 44, 0.08);
+    box-shadow: none;
 }}
 
 /* inputs */
@@ -246,7 +245,7 @@ header[data-testid="stHeader"] {{ background: transparent; }}
 [data-testid="stFileUploaderDropzone"] {{
     border: 2px dashed rgba(13, 157, 108, 0.55);
     border-radius: 18px;
-    background: rgba(255, 255, 255, 0.65);
+    background: rgba(255, 255, 255, 0.30);
     min-height: 190px;
     display: flex;
     align-items: center;
@@ -254,28 +253,38 @@ header[data-testid="stHeader"] {{ background: transparent; }}
     padding: 1.6rem 1rem;
 }}
 [data-testid="stFileUploaderDropzone"]:hover {{
-    background: rgba(229, 245, 236, 0.85);
+    background: rgba(229, 245, 236, 0.55);
     border-color: rgba(13, 157, 108, 0.85);
 }}
 
-/* expander + code (reasoning trace) */
+/* expander + code (reasoning trace): an open section led by a
+   divider line, not a box */
 [data-testid="stExpander"] {{
-    border: 1px solid rgba(11, 110, 79, 0.2);
-    border-radius: 14px;
-    background: rgba(255, 255, 255, 0.6);
+    border: none;
+    border-top: 1px solid rgba(11, 110, 79, 0.16);
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+}}
+/* Streamlit 1.68 draws the expander outline on the child <details>
+   element, not on the stExpander wrapper: strip it there too. */
+[data-testid="stExpander"] details {{
+    border: none;
+    border-radius: 0;
+    background: transparent;
 }}
 [data-testid="stExpander"] summary {{ font-weight: 600; color: #0b4d33; }}
 .stCode, pre {{ border-radius: 12px; }}
 
-/* bordered section containers */
-[data-testid="stVerticalBlockBorderWrapper"] {{
-    border-radius: 18px;
-    border-color: rgba(11, 110, 79, 0.18);
-    background: rgba(255, 255, 255, 0.55);
-}}
+/* section containers: the pages use plain st.container() with no
+   border argument, so sections are open groupings held together by
+   spacing and headings on the background, never boxes sitting on
+   it. (In Streamlit 1.68 a bordered container is a stVerticalBlock
+   carrying the border itself; there is no wrapper testid to
+   restyle, which is why the border is removed at the source.) */
 
 @media (max-width: 640px) {{
-    .block-container {{ padding: 1.25rem 1.05rem 1.6rem; margin-top: 0.7rem; border-radius: 20px; }}
+    .block-container {{ padding: 1rem 0.9rem 1.6rem; margin-top: 0.3rem; }}
     .dc-name {{ font-size: 1.55rem; }}
     .dc-logo {{ width: 44px; height: 44px; flex-basis: 44px; border-radius: 13px; }}
     .dc-hero-title {{ font-size: 1.9rem; }}

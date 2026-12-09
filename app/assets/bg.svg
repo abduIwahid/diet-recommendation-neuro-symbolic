@@ -5,6 +5,15 @@
       <stop offset="0.55" stop-color="#e7f5ec"/>
       <stop offset="1" stop-color="#e2f3ee"/>
     </linearGradient>
+    <!-- soft radial lightening behind the central content column:
+         strongest where the text flows, fading out to the edges so
+         the illustration stays visible there. A gradient, not a
+         rectangle: there is no box edge anywhere. -->
+    <radialGradient id="scrim" cx="0.5" cy="0.36" r="0.78">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.60"/>
+      <stop offset="0.55" stop-color="#ffffff" stop-opacity="0.40"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.10"/>
+    </radialGradient>
   </defs>
 
   <rect width="1440" height="900" fill="url(#base)"/>
@@ -82,6 +91,7 @@
     <circle cx="908" cy="112" r="13" fill="#95c98a"/>
   </g>
 
-  <!-- uniform scrim: guarantees text legibility over every element -->
-  <rect width="1440" height="900" fill="#ffffff" opacity="0.42"/>
+  <!-- soft radial lightening: keeps text legible in the content
+       column while the illustrated edges stay visible -->
+  <rect width="1440" height="900" fill="url(#scrim)"/>
 </svg>

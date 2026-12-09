@@ -115,3 +115,19 @@ groups, limitations). Behaviour identical: Playwright click-through
 trace) and `app.main --demo` exit 0. README layout updated;
 `docs/ui-preview.png` is now the landing page. Details:
 `brain/changes/sessions/2026-12-09-08-multipage-restructure.md`.
+
+## Update — 2026-12-09 (session 09): flowing background, no fixed boxes
+
+Wadi's correction: "background ke uper ye again white fix boxes na
+hon na." DONE: the frosted content card and every bordered section
+container are removed — content now flows directly on the SVG
+background (whose uniform scrim became a soft radial lightening,
+strongest behind the content column). Verdict alerts are soft
+tinted bands without shadow; expanders are open sections under a
+divider line; the sidebar is a translucent wash; header/footer
+blend into the background. The dashed dropzone outline stays (input
+affordance). Behaviour verified identical: Playwright screenshots
+(1280px + 390px) inspected box-free and legible, live menu verdict
+caesar_salad/ali = AVOID, `app.main --demo` exit 0.
+`docs/ui-preview.png` refreshed. Details:
+`brain/changes/sessions/2026-12-09-09-flowing-background-no-boxes.md`.

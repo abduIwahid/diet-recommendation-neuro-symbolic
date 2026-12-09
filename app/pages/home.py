@@ -54,20 +54,20 @@ st.markdown(
 st.header("What is inside")
 b1, b2, b3 = st.columns(3)
 with b1:
-    with st.container(border=True):
+    with st.container():
         st.subheader("Dish recognition")
         st.write("A ResNet-18 CNN classifies dish photos into 25 classes "
                  "and reports a confidence score with every prediction. "
                  "Below 0.60 confidence the system honestly says it is "
                  "uncertain instead of guessing.")
 with b2:
-    with st.container(border=True):
+    with st.container():
         st.subheader("Knowledge base")
         st.write("597 hand-built facts in a 45-predicate vocabulary: "
                  "dishes, ingredients, nutrition per serving, diets, "
                  "allergy classes, health conditions and user profiles.")
 with b3:
-    with st.container(border=True):
+    with st.container():
         st.subheader("Rule engine")
         st.write("25 logical rules over a hand-written inference engine "
                  "(unification, backward chaining with proof trees). "
@@ -89,7 +89,7 @@ steps = [
 ]
 for col, (num, title, text) in zip((s1, s2, s3, s4), steps):
     with col:
-        with st.container(border=True):
+        with st.container():
             st.markdown(f'<div class="dc-step-num">{num}</div>',
                         unsafe_allow_html=True)
             st.subheader(title)
@@ -114,7 +114,7 @@ profiles = [
 ]
 for col, (name, summary, text) in zip((p1, p2, p3), profiles):
     with col:
-        with st.container(border=True):
+        with st.container():
             st.subheader(name)
             st.markdown(f"**{summary}**")
             st.write(text)

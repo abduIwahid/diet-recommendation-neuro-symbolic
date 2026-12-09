@@ -21,8 +21,9 @@ and hands over to the page the user picked:
 Everything shared (styles, header, footer, the profile sidebar and
 the results renderer) lives in app/chrome.py and is used by every
 page, so the design system (full-screen food SVG background in
-app/assets/bg.svg, frosted card, fresh green palette, Plus Jakarta
-Sans) is identical site-wide. Navigation is rendered as pills in the
+app/assets/bg.svg, content flowing on the background with no fixed
+boxes, fresh green palette, Plus Jakarta Sans) is identical
+site-wide. Navigation is rendered as pills in the
 header (st.navigation position="hidden"), not in the sidebar; the
 sidebar carries the profile picker on the two checker pages.
 

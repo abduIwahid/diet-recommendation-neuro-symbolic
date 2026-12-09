@@ -26,7 +26,7 @@ st.caption("Every dish in the knowledge base, checked against your "
 
 user, user_facts = chrome.profile_sidebar()
 
-with st.container(border=True):
+with st.container():
     dish = st.selectbox("Dish", chrome.menu_dishes())
     if st.button("Reason about this dish"):
         pkg = pipeline.analyse_dish(user, dish, user_facts=user_facts)

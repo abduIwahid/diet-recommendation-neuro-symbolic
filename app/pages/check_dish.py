@@ -28,7 +28,7 @@ st.caption("A photo is classified by the deep-learning model; the "
 
 user, user_facts = chrome.profile_sidebar()
 
-with st.container(border=True):
+with st.container():
     source = st.radio("Photo source",
                       ["Upload a photo", "Pick a demo photo"],
                       horizontal=True)
