@@ -1,11 +1,17 @@
-# Symbolic side (kb/ + engine/): Python standard library ONLY — the KRR
-# core is hand-written by design (brain/DECISIONS.md ADR-003, no
-# rule-engine / logic libraries). The only requirement is the test runner.
-pytest>=8
+# Runtime dependencies for the Streamlit web UI (app/web.py) — this is
+# the file Streamlit Community Cloud installs from.
+#
+# The symbolic core (kb/ + engine/) is Python standard library ONLY
+# (hand-written by design, brain/DECISIONS.md ADR-003). The packages
+# below serve the DL model (models/predict.py) and the web UI.
+#
+# CPU-only PyTorch wheels: the default PyPI torch wheel bundles CUDA
+# libraries (several GB) which exceed Streamlit Cloud limits; the app
+# runs inference on CPU.
+--extra-index-url https://download.pytorch.org/whl/cpu
 
-# DL side (models/, owned by the ML agent): PyTorch + torchvision live in
-# the project virtualenv at .venv/ — do NOT install torch into the system
-# python. The engine imports run with plain python3 without torch present.
-# The full test suite (tests/test_queries.py has a real-model Q4 test)
-# and the web UI (app/web.py, Streamlit) run under the .venv python:
-# .venv/ additionally holds pytest, torch, torchvision, pillow, streamlit.
+streamlit>=1.40
+torch>=2.0
+torchvision>=0.15
+pillow>=10.0
+numpy>=1.26

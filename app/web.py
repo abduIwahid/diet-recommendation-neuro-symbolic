@@ -16,16 +16,24 @@ English only, no emojis.
 """
 from __future__ import annotations
 
+import sys
 import tempfile
 from pathlib import Path
 
 import streamlit as st
 
+# The app/engine/kb packages live at the project root. When this file is
+# run as a script (e.g. by Streamlit Cloud, which puts this file's own
+# folder on sys.path), the root is not importable — add it, resolved
+# from this file's location so the working directory does not matter.
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
 from app import pipeline
 from engine.terms import C
 from kb.facts import build_factbase
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DEMO_DATA = PROJECT_ROOT / "demo_data"
 
 DIETS = ["vegetarian", "vegan", "gluten_free", "nut_free", "low_calorie",
