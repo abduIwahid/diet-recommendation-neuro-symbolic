@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2faf3"/>
+      <stop offset="0.55" stop-color="#e7f5ec"/>
+      <stop offset="1" stop-color="#e2f3ee"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#base)"/>
+
+  <!-- large flat tint shapes, kept pale so content wins -->
+  <circle cx="1290" cy="60" r="330" fill="#d9efe0"/>
+  <circle cx="90" cy="830" r="300" fill="#d8eee9"/>
+  <circle cx="1380" cy="760" r="170" fill="#e3f1da"/>
+  <circle cx="180" cy="120" r="130" fill="#e7f3dc"/>
+
+  <!-- leaf sprig, top-left -->
+  <g opacity="0.55" fill="#3d9e6d">
+    <path d="M64 210 q10 -70 66 -96 q-4 62 -66 96z"/>
+    <path d="M96 236 q44 -44 96 -40 q-26 46 -96 40z"/>
+    <path d="M52 268 q-6 -52 30 -86 q22 44 -30 86z"/>
+  </g>
+  <path d="M60 250 q40 -70 120 -140" stroke="#2f8f5f" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- citrus slice, top-right -->
+  <g opacity="0.6">
+    <circle cx="1308" cy="180" r="86" fill="#f7b733"/>
+    <circle cx="1308" cy="180" r="72" fill="#ffd98a"/>
+    <g stroke="#f7b733" stroke-width="6">
+      <line x1="1308" y1="112" x2="1308" y2="248"/>
+      <line x1="1240" y1="180" x2="1376" y2="180"/>
+      <line x1="1260" y1="132" x2="1356" y2="228"/>
+      <line x1="1356" y1="132" x2="1260" y2="228"/>
+    </g>
+    <path d="M1362 118 q34 -26 62 -12 q-16 30 -62 12z" fill="#3d9e6d"/>
+  </g>
+
+  <!-- avocado, bottom-right -->
+  <g opacity="0.6">
+    <path d="M1278 700 q58 -96 116 0 q40 74 -10 118 q-44 36 -92 0 q-52 -44 -14 -118z" fill="#5aa469"/>
+    <path d="M1289 706 q48 -78 95 0 q32 60 -8 97 q-36 29 -75 0 q-42 -36 -12 -97z" fill="#a7d3a6"/>
+    <circle cx="1336" cy="768" r="30" fill="#8a5a33"/>
+    <circle cx="1326" cy="758" r="9" fill="#a97a4b"/>
+  </g>
+
+  <!-- tomato, bottom-left -->
+  <g opacity="0.55">
+    <circle cx="150" cy="716" r="72" fill="#e2604f"/>
+    <ellipse cx="126" cy="692" rx="22" ry="13" fill="#f08676"/>
+    <path d="M150 646 q-6 -20 -24 -26 q20 -8 30 8 q8 -16 28 -14 q-16 8 -20 22 q14 -2 22 8 q-20 6 -36 2z" fill="#2f8f5f"/>
+  </g>
+
+  <!-- carrot, right edge -->
+  <g opacity="0.5" transform="rotate(24 1420 430)">
+    <path d="M1406 420 q14 -6 28 0 l-8 118 q-6 16 -14 0z" fill="#f08c3c"/>
+    <path d="M1412 424 q-16 -34 -38 -40 q4 30 38 40z" fill="#3d9e6d"/>
+    <path d="M1422 422 q0 -38 18 -54 q10 28 -18 54z" fill="#57b47e"/>
+    <path d="M1432 424 q16 -30 40 -34 q-6 28 -40 34z" fill="#3d9e6d"/>
+  </g>
+
+  <!-- herb leaves, left edge -->
+  <g opacity="0.5" fill="#57b47e">
+    <path d="M18 470 q44 -10 62 26 q-40 16 -62 -26z"/>
+    <path d="M26 540 q40 -22 70 2 q-32 28 -70 -2z"/>
+    <path d="M14 606 q44 -4 58 34 q-42 10 -58 -34z"/>
+  </g>
+
+  <!-- scattered small leaves -->
+  <g opacity="0.4" fill="#2f9e6e">
+    <path d="M420 84 q26 -28 56 -20 q-12 28 -56 20z"/>
+    <path d="M1010 800 q30 -20 56 -4 q-20 24 -56 4z"/>
+    <path d="M700 856 q24 -26 52 -18 q-10 26 -52 18z"/>
+    <path d="M1180 420 q26 -24 54 -14 q-14 26 -54 14z"/>
+    <path d="M250 420 q22 -28 50 -22 q-8 28 -50 22z"/>
+  </g>
+
+  <!-- soft berries, top-centre right -->
+  <g opacity="0.45">
+    <circle cx="880" cy="96" r="20" fill="#7fb069"/>
+    <circle cx="916" cy="76" r="15" fill="#5aa469"/>
+    <circle cx="908" cy="112" r="13" fill="#95c98a"/>
+  </g>
+
+  <!-- uniform scrim: guarantees text legibility over every element -->
+  <rect width="1440" height="900" fill="#ffffff" opacity="0.42"/>
+</svg>

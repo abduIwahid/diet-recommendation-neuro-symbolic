@@ -9,6 +9,15 @@
 University Islamabad, Attock Campus — Fall 2026. Instructor: Dr. M. Sharif.
 **Team:** Abdul Wahid · Faseeh · Daniyal Badshah (division in `brain/TEAM.md`).
 
+## Live demo
+
+**Try it: [diet-check.streamlit.app](https://diet-check.streamlit.app)** —
+pick a demo profile (or build a custom one), choose a dish from the menu
+or a photo, and get a colour-coded verdict with cautions, portion advice,
+alternatives and the full reasoning trace behind it.
+
+![Diet Check web UI](docs/ui-preview.png)
+
 ## The implemented paper — and our declared extension
 
 Deng, X., & Tu, W. (2026). *Personalized Nutrition-Aware Dietary
@@ -84,7 +93,9 @@ reported **uncertain** (below the 0.60 threshold, R-15) with no verdict.
 ## Repository layout
 
 ```
-app/        pipeline, CLI (app/main.py), Streamlit UI (app/web.py)
+app/        pipeline, CLI (app/main.py), Streamlit UI (app/web.py —
+            the "Diet Check" branded UI; background art in app/assets/)
+docs/       ui-preview.png — screenshot of the live web UI
 engine/     terms, unification, KB store, backward/forward chaining, tracer, DL bridge
 kb/         facts (597), the 25 rules, predicate vocabulary
 models/     dataset build, training, inference; metrics.json + labels.json
