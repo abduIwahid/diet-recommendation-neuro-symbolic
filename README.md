@@ -11,7 +11,7 @@ University Islamabad, Attock Campus — Fall 2026. Instructor: Dr. M. Sharif.
 
 ## Live demo
 
-**Try it: [diet-check.streamlit.app](https://diet-check.streamlit.app)** —
+**Try it: [krr-diet.vercel.app](https://krr-diet.vercel.app)** (full-stack Next.js + Tailwind + FastAPI, browser ONNX recognition) — legacy Streamlit version: [diet-check.streamlit.app](https://diet-check.streamlit.app).
 pick a demo profile (or build a custom one), choose a dish from the menu
 or a photo, and get a colour-coded verdict with cautions, portion advice,
 alternatives and the full reasoning trace behind it.
