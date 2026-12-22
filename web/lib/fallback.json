@@ -1,0 +1,1008 @@
+{
+  "generated_from": "kb/facts.py + kb/rules.py via backend payload builders",
+  "dishes": [
+    {
+      "id": "caesar_salad",
+      "name": "Caesar Salad",
+      "cuisine": "italian",
+      "course": "salad",
+      "ingredients": [
+        "caesar_dressing",
+        "chicken",
+        "croutons",
+        "parmesan",
+        "romaine_lettuce"
+      ],
+      "nutrition": {
+        "calories_kcal": 470,
+        "protein_g": 20,
+        "carbs_g": 18,
+        "fat_g": 36,
+        "sugar_g": 4,
+        "sodium_mg": 950,
+        "fibre_g": 4
+      },
+      "spicy_level": 0
+    },
+    {
+      "id": "chicken_curry",
+      "name": "Chicken Curry",
+      "cuisine": "indian",
+      "course": "curry",
+      "ingredients": [
+        "chicken",
+        "coconut_milk",
+        "curry_spices",
+        "ginger",
+        "onion",
+        "tomato"
+      ],
+      "nutrition": {
+        "calories_kcal": 450,
+        "protein_g": 32,
+        "carbs_g": 20,
+        "fat_g": 26,
+        "sugar_g": 5,
+        "sodium_mg": 700,
+        "fibre_g": 4
+      },
+      "spicy_level": 3
+    },
+    {
+      "id": "chicken_wings",
+      "name": "Chicken Wings",
+      "cuisine": "american",
+      "course": "fried",
+      "ingredients": [
+        "butter",
+        "celery",
+        "chicken",
+        "hot_sauce"
+      ],
+      "nutrition": {
+        "calories_kcal": 480,
+        "protein_g": 30,
+        "carbs_g": 8,
+        "fat_g": 34,
+        "sugar_g": 1,
+        "sodium_mg": 900,
+        "fibre_g": 1
+      },
+      "spicy_level": 3
+    },
+    {
+      "id": "chocolate_cake",
+      "name": "Chocolate Cake",
+      "cuisine": "international",
+      "course": "dessert",
+      "ingredients": [
+        "butter",
+        "cocoa",
+        "egg",
+        "milk",
+        "sugar",
+        "wheat_flour"
+      ],
+      "nutrition": {
+        "calories_kcal": 450,
+        "protein_g": 6,
+        "carbs_g": 60,
+        "fat_g": 22,
+        "sugar_g": 40,
+        "sodium_mg": 350,
+        "fibre_g": 2
+      },
+      "spicy_level": 0
+    },
+    {
+      "id": "club_sandwich",
+      "name": "Club Sandwich",
+      "cuisine": "american",
+      "course": "snack",
+      "ingredients": [
+        "bacon",
+        "chicken",
+        "egg",
+        "lettuce",
+        "mayonnaise",
+        "wheat_bread"
+      ],
+      "nutrition": {
+        "calories_kcal": 590,
+        "protein_g": 30,
+        "carbs_g": 45,
+        "fat_g": 30,
+        "sugar_g": 6,
+        "sodium_mg": 1250,
+        "fibre_g": 3
+      },
+      "spicy_level": 0
+    },
+    {
+      "id": "dumplings",
+      "name": "Dumplings",
+      "cuisine": "chinese",
+      "course": "main",
+      "ingredients": [
+        "cabbage",
+        "ginger",
+        "pork",
+        "soy_sauce",
+        "wheat_flour"
+      ],
+      "nutrition": {
+        "calories_kcal": 450,
+        "protein_g": 16,
+        "carbs_g": 55,
+        "fat_g": 18,
+        "sugar_g": 3,
+        "sodium_mg": 800,
+        "fibre_g": 3
+      },
+      "spicy_level": 1
+    },
+    {
+      "id": "egg_white_omelette",
+      "name": "Egg White Omelette",
+      "cuisine": "american",
+      "course": "breakfast",
+      "ingredients": [
+        "egg_white",
+        "mushroom",
+        "olive_oil",
+        "spinach",
+        "tomato"
+      ],
+      "nutrition": {
+        "calories_kcal": 190,
+        "protein_g": 26,
+        "carbs_g": 4,
+        "fat_g": 8,
+        "sugar_g": 2,
+        "sodium_mg": 400,
+        "fibre_g": 1
+      },
+      "spicy_level": 0
+    },
+    {
+      "id": "french_fries",
+      "name": "French Fries",
+      "cuisine": "american",
+      "course": "fried",
+      "ingredients": [
+        "potato",
+        "salt",
+        "vegetable_oil"
+      ],
+      "nutrition": {
+        "calories_kcal": 365,
+        "protein_g": 4,
+        "carbs_g": 48,
+        "fat_g": 17,
+        "sugar_g": 1,
+        "sodium_mg": 246,
+        "fibre_g": 4
+      },
+      "spicy_level": 0
+    },
+    {
+      "id": "fried_rice",
+      "name": "Fried Rice",
+      "cuisine": "chinese",
+      "course": "fried",
+      "ingredients": [
+        "carrot",
+        "egg",
+        "peas",
+        "sesame_oil",
+        "soy_sauce",
+        "spring_onion"
+      ],
+      "nutrition": {
+        "calories_kcal": 550,
+        "protein_g": 12,
+        "carbs_g": 70,
+        "fat_g": 22,
+        "sugar_g": 4,
+        "sodium_mg": 950,
+        "fibre_g": 3
+      },
+      "spicy_level": 1
+    },
+    {
+      "id": "fruit_salad",
+      "name": "Fruit Salad",
+      "cuisine": "international",
+      "course": "salad",
+      "ingredients": [
+        "apple",
+        "banana",
+        "grapes",
+        "mint",
+        "orange"
+      ],
+      "nutrition": {
+        "calories_kcal": 180,
+        "protein_g": 2,
+        "carbs_g": 45,
+        "fat_g": 1,
+        "sugar_g": 32,
+        "sodium_mg": 10,
+        "fibre_g": 6
+      },
+      "spicy_level": 0
+    },
+    {
+      "id": "greek_salad",
+      "name": "Greek Salad",
+      "cuisine": "mediterranean",
+      "course": "salad",
+      "ingredients": [
+        "cucumber",
+        "feta_cheese",
+        "olive_oil",
+        "olives",
+        "red_onion",
+        "tomato"
+      ],
+      "nutrition": {
+        "calories_kcal": 320,
+        "protein_g": 9,
+        "carbs_g": 14,
+        "fat_g": 26,
+        "sugar_g": 8,
+        "sodium_mg": 700,
+        "fibre_g": 5
+      },
+      "spicy_level": 0
+    },
+    {
+      "id": "grilled_chicken",
+      "name": "Grilled Chicken",
+      "cuisine": "american",
+      "course": "grilled",
+      "ingredients": [
+        "black_pepper",
+        "chicken",
+        "garlic",
+        "lemon",
+        "olive_oil"
+      ],
+      "nutrition": {
+        "calories_kcal": 280,
+        "protein_g": 42,
+        "carbs_g": 0,
+        "fat_g": 10,
+        "sugar_g": 0,
+        "sodium_mg": 300,
+        "fibre_g": 0
+      },
+      "spicy_level": 1
+    },
+    {
+      "id": "grilled_fish",
+      "name": "Grilled Fish",
+      "cuisine": "mediterranean",
+      "course": "grilled",
+      "ingredients": [
+        "garlic",
+        "lemon",
+        "olive_oil",
+        "parsley",
+        "sea_bass"
+      ],
+      "nutrition": {
+        "calories_kcal": 300,
+        "protein_g": 38,
+        "carbs_g": 0,
+        "fat_g": 14,
+        "sugar_g": 0,
+        "sodium_mg": 200,
+        "fibre_g": 0
+      },
+      "spicy_level": 0
+    },
+    {
+      "id": "grilled_salmon",
+      "name": "Grilled Salmon",
+      "cuisine": "mediterranean",
+      "course": "grilled",
+      "ingredients": [
+        "broccoli",
+        "garlic",
+        "lemon",
+        "olive_oil",
+        "salmon"
+      ],
+      "nutrition": {
+        "calories_kcal": 380,
+        "protein_g": 40,
+        "carbs_g": 0,
+        "fat_g": 22,
+        "sugar_g": 0,
+        "sodium_mg": 120,
+        "fibre_g": 0
+      },
+      "spicy_level": 0
+    },
+    {
+      "id": "hamburger",
+      "name": "Hamburger",
+      "cuisine": "american",
+      "course": "grilled",
+      "ingredients": [
+        "beef",
+        "cheese",
+        "lettuce",
+        "tomato",
+        "wheat_bun"
+      ],
+      "nutrition": {
+        "calories_kcal": 550,
+        "protein_g": 28,
+        "carbs_g": 40,
+        "fat_g": 30,
+        "sugar_g": 9,
+        "sodium_mg": 900,
+        "fibre_g": 3
+      },
+      "spicy_level": 0
+    },
+    {
+      "id": "hot_dog",
+      "name": "Hot Dog",
+      "cuisine": "american",
+      "course": "snack",
+      "ingredients": [
+        "mustard",
+        "onion",
+        "sausage",
+        "wheat_bun"
+      ],
+      "nutrition": {
+        "calories_kcal": 450,
+        "protein_g": 14,
+        "carbs_g": 35,
+        "fat_g": 28,
+        "sugar_g": 5,
+        "sodium_mg": 1100,
+        "fibre_g": 2
+      },
+      "spicy_level": 1
+    },
+    {
+      "id": "ice_cream",
+      "name": "Ice Cream",
+      "cuisine": "international",
+      "course": "dessert",
+      "ingredients": [
+        "cream",
+        "egg",
+        "milk",
+        "sugar",
+        "vanilla"
+      ],
+      "nutrition": {
+        "calories_kcal": 280,
+        "protein_g": 5,
+        "carbs_g": 32,
+        "fat_g": 15,
+        "sugar_g": 28,
+        "sodium_mg": 100,
+        "fibre_g": 1
+      },
+      "spicy_level": 0
+    },
+    {
+      "id": "lasagna",
+      "name": "Lasagna",
+      "cuisine": "italian",
+      "course": "pasta",
+      "ingredients": [
+        "beef",
+        "cheese",
+        "milk",
+        "onion",
+        "pasta_sheets",
+        "tomato"
+      ],
+      "nutrition": {
+        "calories_kcal": 580,
+        "protein_g": 28,
+        "carbs_g": 50,
+        "fat_g": 30,
+        "sugar_g": 7,
+        "sodium_mg": 900,
+        "fibre_g": 4
+      },
+      "spicy_level": 0
+    },
+    {
+      "id": "nachos",
+      "name": "Nachos",
+      "cuisine": "mexican",
+      "course": "snack",
+      "ingredients": [
+        "black_beans",
+        "cheese",
+        "corn_tortilla",
+        "jalapeno",
+        "sour_cream"
+      ],
+      "nutrition": {
+        "calories_kcal": 560,
+        "protein_g": 12,
+        "carbs_g": 55,
+        "fat_g": 32,
+        "sugar_g": 3,
+        "sodium_mg": 1000,
+        "fibre_g": 6
+      },
+      "spicy_level": 2
+    },
+    {
+      "id": "oatmeal",
+      "name": "Oatmeal",
+      "cuisine": "american",
+      "course": "breakfast",
+      "ingredients": [
+        "banana",
+        "honey",
+        "milk",
+        "oats",
+        "walnuts"
+      ],
+      "nutrition": {
+        "calories_kcal": 300,
+        "protein_g": 10,
+        "carbs_g": 54,
+        "fat_g": 6,
+        "sugar_g": 12,
+        "sodium_mg": 150,
+        "fibre_g": 8
+      },
+      "spicy_level": 0
+    },
+    {
+      "id": "pad_thai",
+      "name": "Pad Thai",
+      "cuisine": "thai",
+      "course": "pasta",
+      "ingredients": [
+        "bean_sprouts",
+        "egg",
+        "noodles",
+        "peanut",
+        "shrimp",
+        "tamarind"
+      ],
+      "nutrition": {
+        "calories_kcal": 520,
+        "protein_g": 22,
+        "carbs_g": 62,
+        "fat_g": 22,
+        "sugar_g": 18,
+        "sodium_mg": 1100,
+        "fibre_g": 4
+      },
+      "spicy_level": 2
+    },
+    {
+      "id": "pancakes",
+      "name": "Pancakes",
+      "cuisine": "american",
+      "course": "breakfast",
+      "ingredients": [
+        "butter",
+        "egg",
+        "maple_syrup",
+        "milk",
+        "sugar",
+        "wheat_flour"
+      ],
+      "nutrition": {
+        "calories_kcal": 520,
+        "protein_g": 10,
+        "carbs_g": 75,
+        "fat_g": 20,
+        "sugar_g": 25,
+        "sodium_mg": 800,
+        "fibre_g": 3
+      },
+      "spicy_level": 0
+    },
+    {
+      "id": "pho",
+      "name": "Pho",
+      "cuisine": "vietnamese",
+      "course": "soup",
+      "ingredients": [
+        "basil",
+        "bean_sprouts",
+        "beef",
+        "chili",
+        "lime",
+        "onion"
+      ],
+      "nutrition": {
+        "calories_kcal": 450,
+        "protein_g": 28,
+        "carbs_g": 55,
+        "fat_g": 8,
+        "sugar_g": 4,
+        "sodium_mg": 1500,
+        "fibre_g": 3
+      },
+      "spicy_level": 2
+    },
+    {
+      "id": "pizza",
+      "name": "Pizza",
+      "cuisine": "italian",
+      "course": "main",
+      "ingredients": [
+        "basil",
+        "cheese",
+        "olive_oil",
+        "pepperoni",
+        "tomato",
+        "wheat_flour"
+      ],
+      "nutrition": {
+        "calories_kcal": 850,
+        "protein_g": 36,
+        "carbs_g": 100,
+        "fat_g": 34,
+        "sugar_g": 8,
+        "sodium_mg": 1600,
+        "fibre_g": 5
+      },
+      "spicy_level": 1
+    },
+    {
+      "id": "quinoa_bowl",
+      "name": "Quinoa Bowl",
+      "cuisine": "international",
+      "course": "salad",
+      "ingredients": [
+        "avocado",
+        "chickpeas",
+        "cucumber",
+        "olive_oil",
+        "quinoa",
+        "tomato"
+      ],
+      "nutrition": {
+        "calories_kcal": 520,
+        "protein_g": 27,
+        "carbs_g": 62,
+        "fat_g": 18,
+        "sugar_g": 6,
+        "sodium_mg": 380,
+        "fibre_g": 13
+      },
+      "spicy_level": 1
+    },
+    {
+      "id": "ramen",
+      "name": "Ramen",
+      "cuisine": "japanese",
+      "course": "soup",
+      "ingredients": [
+        "chili_oil",
+        "egg",
+        "noodles",
+        "pork",
+        "seaweed",
+        "spring_onion"
+      ],
+      "nutrition": {
+        "calories_kcal": 500,
+        "protein_g": 20,
+        "carbs_g": 65,
+        "fat_g": 18,
+        "sugar_g": 5,
+        "sodium_mg": 1800,
+        "fibre_g": 3
+      },
+      "spicy_level": 2
+    },
+    {
+      "id": "spaghetti_bolognese",
+      "name": "Spaghetti Bolognese",
+      "cuisine": "italian",
+      "course": "pasta",
+      "ingredients": [
+        "beef",
+        "garlic",
+        "olive_oil",
+        "onion",
+        "spaghetti",
+        "tomato"
+      ],
+      "nutrition": {
+        "calories_kcal": 620,
+        "protein_g": 30,
+        "carbs_g": 70,
+        "fat_g": 24,
+        "sugar_g": 9,
+        "sodium_mg": 700,
+        "fibre_g": 6
+      },
+      "spicy_level": 0
+    },
+    {
+      "id": "spring_rolls",
+      "name": "Spring Rolls",
+      "cuisine": "vietnamese",
+      "course": "fried",
+      "ingredients": [
+        "cabbage",
+        "carrot",
+        "mushroom",
+        "sesame_oil",
+        "spring_onion"
+      ],
+      "nutrition": {
+        "calories_kcal": 280,
+        "protein_g": 8,
+        "carbs_g": 35,
+        "fat_g": 12,
+        "sugar_g": 5,
+        "sodium_mg": 500,
+        "fibre_g": 3
+      },
+      "spicy_level": 1
+    },
+    {
+      "id": "steak",
+      "name": "Steak",
+      "cuisine": "american",
+      "course": "grilled",
+      "ingredients": [
+        "beef",
+        "black_pepper",
+        "butter",
+        "garlic",
+        "salt"
+      ],
+      "nutrition": {
+        "calories_kcal": 520,
+        "protein_g": 48,
+        "carbs_g": 0,
+        "fat_g": 34,
+        "sugar_g": 0,
+        "sodium_mg": 150,
+        "fibre_g": 0
+      },
+      "spicy_level": 1
+    },
+    {
+      "id": "steamed_vegetables",
+      "name": "Steamed Vegetables",
+      "cuisine": "international",
+      "course": "main",
+      "ingredients": [
+        "broccoli",
+        "carrot",
+        "cauliflower",
+        "garlic",
+        "olive_oil",
+        "zucchini"
+      ],
+      "nutrition": {
+        "calories_kcal": 120,
+        "protein_g": 4,
+        "carbs_g": 22,
+        "fat_g": 2,
+        "sugar_g": 6,
+        "sodium_mg": 80,
+        "fibre_g": 7
+      },
+      "spicy_level": 0
+    },
+    {
+      "id": "sushi",
+      "name": "Sushi",
+      "cuisine": "japanese",
+      "course": "main",
+      "ingredients": [
+        "avocado",
+        "cucumber",
+        "salmon",
+        "seaweed",
+        "wasabi"
+      ],
+      "nutrition": {
+        "calories_kcal": 420,
+        "protein_g": 16,
+        "carbs_g": 60,
+        "fat_g": 10,
+        "sugar_g": 8,
+        "sodium_mg": 600,
+        "fibre_g": 3
+      },
+      "spicy_level": 1
+    },
+    {
+      "id": "tacos",
+      "name": "Tacos",
+      "cuisine": "mexican",
+      "course": "main",
+      "ingredients": [
+        "beef",
+        "cheese",
+        "corn_tortilla",
+        "lettuce",
+        "onion",
+        "tomato"
+      ],
+      "nutrition": {
+        "calories_kcal": 480,
+        "protein_g": 24,
+        "carbs_g": 42,
+        "fat_g": 24,
+        "sugar_g": 4,
+        "sodium_mg": 750,
+        "fibre_g": 6
+      },
+      "spicy_level": 2
+    },
+    {
+      "id": "vegetable_soup",
+      "name": "Vegetable Soup",
+      "cuisine": "international",
+      "course": "soup",
+      "ingredients": [
+        "carrot",
+        "celery",
+        "onion",
+        "potato",
+        "tomato",
+        "vegetable_oil"
+      ],
+      "nutrition": {
+        "calories_kcal": 150,
+        "protein_g": 5,
+        "carbs_g": 24,
+        "fat_g": 4,
+        "sugar_g": 7,
+        "sodium_mg": 600,
+        "fibre_g": 6
+      },
+      "spicy_level": 0
+    }
+  ],
+  "demo_users": [
+    {
+      "id": "ali",
+      "name": "Ali",
+      "diet": "vegetarian",
+      "goal": "muscle_gain",
+      "conditions": [
+        "none"
+      ],
+      "allergy": "none",
+      "bmi": 23.1,
+      "age": 24,
+      "dislikes": "mushroom"
+    },
+    {
+      "id": "sara",
+      "name": "Sara",
+      "diet": "low_calorie",
+      "goal": "weight_loss",
+      "conditions": [
+        "hypertension"
+      ],
+      "allergy": "nut",
+      "bmi": 27.4,
+      "age": 26,
+      "dislikes": "chili"
+    },
+    {
+      "id": "bilal",
+      "name": "Bilal",
+      "diet": "diabetic",
+      "goal": "maintenance",
+      "conditions": [
+        "diabetes"
+      ],
+      "allergy": "none",
+      "bmi": 31.2,
+      "age": 35,
+      "dislikes": "olives"
+    }
+  ],
+  "options": {
+    "diets": [
+      "vegetarian",
+      "vegan",
+      "gluten_free",
+      "nut_free",
+      "low_calorie",
+      "diabetic"
+    ],
+    "goals": [
+      "weight_loss",
+      "muscle_gain",
+      "maintenance"
+    ],
+    "conditions": [
+      "none",
+      "diabetes",
+      "hypertension",
+      "obesity",
+      "heart_disease"
+    ],
+    "allergies": [
+      "none",
+      "nut",
+      "dairy",
+      "egg",
+      "gluten_grain",
+      "seafood"
+    ]
+  },
+  "rules": [
+    {
+      "id": "R-01",
+      "name": "forbidden_for_diet",
+      "description": "An ingredient is forbidden for a diet when its class is avoided by that diet.",
+      "clauses": 1
+    },
+    {
+      "id": "R-02",
+      "name": "suitable_for",
+      "description": "Support: violates_diet. Main: a dish is suitable for a diet unless a forbidden-class ingredient is present (NAF #1, closed world).",
+      "clauses": 2
+    },
+    {
+      "id": "R-03",
+      "name": "allergy_safe",
+      "description": "Support: violates_allergy. Main: a dish is allergy-safe for a user unless an allergen-class ingredient is present (NAF #2).",
+      "clauses": 2
+    },
+    {
+      "id": "R-04",
+      "name": "diet_inheritance_vegan",
+      "description": "Inheritance (recursive over diet_avoids): vegan inherits every vegetarian restriction; vegan's own dairy/egg facts add the rest.",
+      "clauses": 1
+    },
+    {
+      "id": "R-05",
+      "name": "within_calorie_goal",
+      "description": "Support: calorie_limit from the user's diet cap, or the 550 kcal weight-loss cap. Main: dish calories at or under the user's limit. A dish with no recorded calories is NOT goal-fit (NAF on missing data).",
+      "clauses": 3
+    },
+    {
+      "id": "R-06",
+      "name": "protein_rich",
+      "description": "A dish is protein-rich at 25 g protein per serving or more.",
+      "clauses": 1
+    },
+    {
+      "id": "R-07",
+      "name": "goal_fit_calorie_goals",
+      "description": "Calorie-driven goals: weight_loss and maintenance both fit when the dish is within the user's calorie limit.",
+      "clauses": 2
+    },
+    {
+      "id": "R-08",
+      "name": "goal_fit_muscle_gain",
+      "description": "Muscle-gain goal fits protein-rich dishes.",
+      "clauses": 1
+    },
+    {
+      "id": "R-09",
+      "name": "recommended",
+      "description": "A dish is recommended when it is diet-suitable, allergy-safe and goal-fit (derivation depth 3+).",
+      "clauses": 1
+    },
+    {
+      "id": "R-10",
+      "name": "avoid_allergy",
+      "description": "Exception base: a dish containing an allergen class of the user must be avoided (hard medical constraint).",
+      "clauses": 1
+    },
+    {
+      "id": "R-11",
+      "name": "avoid_diet_violation",
+      "description": "A dish that is not suitable for the user's diet must be avoided (NAF #3, via R-02).",
+      "clauses": 1
+    },
+    {
+      "id": "R-12",
+      "name": "final_verdict_avoid",
+      "description": "Conflict rule: any avoid conclusion decides the final verdict \u2014 exceptions beat recommendations.",
+      "clauses": 1
+    },
+    {
+      "id": "R-13",
+      "name": "final_verdict_recommended",
+      "description": "A recommendation stands only when no avoid conclusion exists (NAF + the R-12 priority, stated explicitly).",
+      "clauses": 1
+    },
+    {
+      "id": "R-14",
+      "name": "dish_matches_image",
+      "description": "DL bridge: a prediction at confidence >= 0.60 is accepted as the dish.",
+      "clauses": 1
+    },
+    {
+      "id": "R-15",
+      "name": "uncertain_prediction",
+      "description": "DL honesty: a prediction under 0.60 with no confident match for the image is uncertain and cannot alone fire recommendation rules.",
+      "clauses": 1
+    },
+    {
+      "id": "R-16",
+      "name": "verdict_for_image",
+      "description": "Integration star (depth 4): the verdict for a photographed dish is the final verdict for the matched dish.",
+      "clauses": 1
+    },
+    {
+      "id": "R-17",
+      "name": "meal_candidate_high",
+      "description": "Top-ranked recommendations: goal-specific strength \u2014 protein-rich for muscle_gain/maintenance, within-calorie for weight_loss.",
+      "clauses": 1
+    },
+    {
+      "id": "R-18",
+      "name": "meal_candidate_ok",
+      "description": "Recommended but not top-ranked (NAF over R-17).",
+      "clauses": 1
+    },
+    {
+      "id": "R-19",
+      "name": "safe_swap",
+      "description": "Recovery: for an avoided dish, suggest a recommended alternative sharing a category (via the R-20 taxonomy walk).",
+      "clauses": 1
+    },
+    {
+      "id": "R-20",
+      "name": "category_member",
+      "description": "Recursion: a dish belongs to its leaf category and, recursively, to every ancestor category (grilled -> main -> dish).",
+      "clauses": 2
+    },
+    {
+      "id": "R-21",
+      "name": "shares_ingredient",
+      "description": "Similarity join: two different dishes sharing an ingredient ('more like this').",
+      "clauses": 1
+    },
+    {
+      "id": "R-22",
+      "name": "daily_pick",
+      "description": "Demo closer: the dish in the user's own photo, when its verdict is recommended, is the daily pick.",
+      "clauses": 1
+    },
+    {
+      "id": "R-23",
+      "name": "caution_high_sugar_diabetes",
+      "description": "Caution (softer than avoid): a diabetic user is warned about dishes with 20 g sugar per serving or more.",
+      "clauses": 1
+    },
+    {
+      "id": "R-24",
+      "name": "caution_condition_family",
+      "description": "Caution family: hypertension -> sodium >= 800 mg warning; heart_disease -> fat >= 30 g warning.",
+      "clauses": 2
+    },
+    {
+      "id": "R-25",
+      "name": "portion_advice",
+      "description": "Portion advice: users with obesity or a weight-loss goal are advised a half portion of dishes at 700 kcal or more.",
+      "clauses": 1
+    }
+  ],
+  "stats": {
+    "facts": 597,
+    "rules": 25,
+    "dishes": 33,
+    "cnn_classes": 25,
+    "cnn_accuracy": 0.77,
+    "tests_passing": 55,
+    "confidence_threshold": 0.6
+  }
+}
