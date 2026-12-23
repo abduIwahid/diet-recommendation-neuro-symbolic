@@ -59,7 +59,7 @@ cd web && npm install && npm run dev             # http://localhost:3000
 ```
 
 Previews: `docs/web-preview-desktop.png`, `docs/web-preview-mobile.png`.
-Not deployed yet; the Streamlit demo above remains the public link.
+Deployed at [krr-diet.vercel.app](https://krr-diet.vercel.app) — the Streamlit version above is the legacy demo.
 
 ## The implemented paper — and our declared extension
 
