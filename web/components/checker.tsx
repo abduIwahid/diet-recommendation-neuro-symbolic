@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import {
   Camera, Check, Flame, ImageUp, Loader2, Search, UtensilsCrossed, UserRound,
 } from "lucide-react";
@@ -37,6 +37,24 @@ export function ProfileBuilder({
     diet: "vegetarian", goal: "maintenance", conditions: ["none"],
     allergy: "none", bmi: 24,
   });
+  const [profileName, setProfileName] = useState("");
+  const [saved, setSaved] = useState<{ name: string; profile: CustomProfile }[]>([]);
+  useEffect(() => {
+    try {
+      const raw = localStorage.getItem("diet-check-profiles");
+      if (raw) setSaved(JSON.parse(raw));
+    } catch { /* ignore */ }
+  }, []);
+  const persist = (next: { name: string; profile: CustomProfile }[]) => {
+    setSaved(next);
+    try { localStorage.setItem("diet-check-profiles", JSON.stringify(next)); } catch { /* ignore */ }
+  };
+  const saveProfile = () => {
+    const name = profileName.trim() || `Profile ${saved.length + 1}`;
+    persist([...saved.filter((s) => s.name !== name), { name, profile: custom }]);
+    setProfileName("");
+    onChange({ kind: "custom", custom_profile: custom });
+  };
 
   const applyCustom = (next: CustomProfile) => {
     setCustom(next);
@@ -104,6 +122,27 @@ export function ProfileBuilder({
         >
           Build a custom profile instead
         </button>
+        {saved.length > 0 && (
+          <div className="mt-3 flex flex-wrap gap-2">
+            {saved.map((s) => (
+              <span key={s.name} className="inline-flex items-center gap-1 rounded-full bg-white/70 py-1 pr-1 pl-4 ring-1 ring-ink/10">
+                <button
+                  className="min-h-9 text-sm font-bold text-pine-deep"
+                  onClick={() => { setCustom(s.profile); onChange({ kind: "custom", custom_profile: s.profile }); }}
+                >
+                  {s.name}
+                </button>
+                <button
+                  aria-label={`Delete ${s.name}`}
+                  className="min-h-9 min-w-9 rounded-full text-ink/50 hover:bg-ink/5"
+                  onClick={() => persist(saved.filter((x) => x.name !== s.name))}
+                >
+                  ×
+                </button>
+              </span>
+            ))}
+          </div>
+        )}
       </div>
 
       {selection.kind === "custom" && (
@@ -159,8 +198,17 @@ export function ProfileBuilder({
               onChange={(e) => applyCustom({ ...custom, bmi: Number(e.target.value) })}
             />
             <p className="text-xs text-ink/55">
-              Asserted into the knowledge base as user facts at runtime. Nothing is stored.
+              Asserted into the knowledge base as user facts at runtime. Recommendations
+              update for this profile automatically.
             </p>
+          </div>
+          <div className="flex flex-wrap items-end gap-3">
+            <div className="min-w-48 flex-1 space-y-1.5">
+              <Label htmlFor="profile-name">Profile name</Label>
+              <Input id="profile-name" placeholder="e.g. Ahmed" value={profileName}
+                onChange={(e) => setProfileName(e.target.value)} />
+            </div>
+            <Button type="button" onClick={saveProfile}>Save profile</Button>
           </div>
         </div>
       )}

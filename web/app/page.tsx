@@ -102,6 +102,18 @@ export default function Home() {
     }
   }, [selection, toast]);
 
+  const rerunTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const handleSelectionChange = (sel: ProfileSelection) => {
+    setSelection(sel);
+    // A verdict on screen belongs to the previous profile — re-predict for the
+    // newly selected/created profile so it never stays stuck on Sara.
+    if (verdict?.dish) {
+      if (rerunTimer.current) clearTimeout(rerunTimer.current);
+      const dish = verdict.dish;
+      rerunTimer.current = setTimeout(() => void runDishCheck(dish, sel), 500);
+    }
+  };
+
   const checkFromMenu = (dish: string) => {
     setSelectedDish(dish);
     document.getElementById("checker")?.scrollIntoView({ behavior: "smooth" });
@@ -292,7 +304,7 @@ export default function Home() {
         </Reveal>
         <div className="mt-9 grid items-start gap-10 lg:grid-cols-2">
           <Reveal className="space-y-9">
-            <ProfileBuilder catalog={catalog} selection={selection} onChange={setSelection} />
+            <ProfileBuilder catalog={catalog} selection={selection} onChange={handleSelectionChange} />
             <CheckerTabs
               catalog={catalog}
               selectedDish={selectedDish}
